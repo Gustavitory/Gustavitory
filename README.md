@@ -19,7 +19,7 @@
 > 💼 [Portfolio](https://grdev.vercel.app/)
 <h3 align="left">Connect with me!</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/gustavo-riera-fullstackdev/" target="blank"><img align="center" src="https://api.iconify.design/logos:linkedin-icon.svg" alt="https://www.linkedin.com/in/guillermo-bravo-294499208/" height="30" width="40" /></a>Gustavo Riera
+  <a href="https://www.linkedin.com/in/gustavo-riera-fullstackdev/" target="blank"><img align="center" src="https://api.iconify.design/logos:linkedin-icon.svg" alt="https://www.linkedin.com/in/gustavofullstack/?locale=en" height="30" width="40" /></a>Gustavo Riera
 </p>
 <br/>
 <br/>
