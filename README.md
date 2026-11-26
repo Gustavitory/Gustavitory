@@ -7,9 +7,9 @@
 </a>
 
 <p>
-  <a href="https://grdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-grdev.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/gustavofullstack"><img src="https://img.shields.io/badge/LinkedIn-gustavofullstack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ggrieraya@gmail.com"><img src="https://img.shields.io/badge/Email-ggrieraya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://grdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-grdev.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" /></a>
+  <a href="https://www.linkedin.com/in/gustavofullstack"><img src="https://img.shields.io/badge/💼_LinkedIn-gustavofullstack-0A66C2?style=for-the-badge&labelColor=0f172a" /></a>
+  <a href="mailto:ggrieraya@gmail.com"><img src="https://img.shields.io/badge/Email-ggrieraya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/📍_Maracay,_Venezuela-1e293b?style=flat-square" />
