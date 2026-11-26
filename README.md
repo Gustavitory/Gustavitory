@@ -7,14 +7,14 @@
 </a>
 
 <p>
-  <a href="https://grdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-grdev.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" /></a>
-  <a href="https://www.linkedin.com/in/gustavofullstack"><img src="https://img.shields.io/badge/💼_LinkedIn-gustavofullstack-0A66C2?style=for-the-badge&labelColor=0f172a" /></a>
-  <a href="mailto:ggrieraya@gmail.com"><img src="https://img.shields.io/badge/Email-ggrieraya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" /></a>
+  <a href="https://grdev.vercel.app"><img src="assets/badges/portfolio-334944.svg" /></a>
+  <a href="https://www.linkedin.com/in/gustavofullstack"><img src="assets/badges/linkedin-e7e01f.svg" /></a>
+  <a href="mailto:ggrieraya@gmail.com"><img src="assets/badges/email-6c678c.svg" /></a>
 </p>
 
-<img src="https://img.shields.io/badge/📍_Maracay,_Venezuela-1e293b?style=flat-square" />
-<img src="https://img.shields.io/badge/🟢_Open_to_remote_&_freelance-1e293b?style=flat-square" />
-<img src="https://img.shields.io/badge/⚡_5+_years_shipping-1e293b?style=flat-square" />
+<img src="assets/badges/maracay-venezuela-0876b9.svg" />
+<img src="assets/badges/open-to-remote-freelance-8518df.svg" />
+<img src="assets/badges/5-years-shipping-dd2db7.svg" />
 
 </div>
 
@@ -97,13 +97,13 @@ OpenTelemetry + Sentry observability, production incident response (e.g. Postgre
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MedusaJS-9333EA?style=for-the-badge&logo=medusa&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" />
-<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
-<img src="https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white" />
+<img src="assets/badges/medusajs-737d20.svg" />
+<img src="assets/badges/react-native-a7adc6.svg" />
+<img src="assets/badges/socket-io-eed054.svg" />
+<img src="assets/badges/expo-52147f.svg" />
+<img src="assets/badges/opentelemetry-ec2305.svg" />
+<img src="assets/badges/sentry-48a472.svg" />
+<img src="assets/badges/linear-d39f57.svg" />
 
 </div>
 
@@ -145,7 +145,7 @@ OpenTelemetry + Sentry observability, production incident response (e.g. Postgre
 
 **Let's build something that handles real money and real traffic.** 🤝
 
-<a href="https://grdev.vercel.app"><img src="https://img.shields.io/badge/💬_Ask_my_portfolio's_AI_about_me-7c3aed?style=for-the-badge" /></a>
+<a href="https://grdev.vercel.app"><img src="assets/badges/ask-my-portfolio-s-ai-about-me-d28aa8.svg" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0f172a&height=120&section=footer" width="100%" />
 
